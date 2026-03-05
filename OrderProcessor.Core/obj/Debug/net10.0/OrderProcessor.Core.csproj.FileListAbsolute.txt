@@ -1,0 +1,11 @@
+/Users/vishenka/OrderProcessorLab/OrderProcessor.Core/bin/Debug/net10.0/OrderProcessor.Core.deps.json
+/Users/vishenka/OrderProcessorLab/OrderProcessor.Core/bin/Debug/net10.0/OrderProcessor.Core.dll
+/Users/vishenka/OrderProcessorLab/OrderProcessor.Core/bin/Debug/net10.0/OrderProcessor.Core.pdb
+/Users/vishenka/OrderProcessorLab/OrderProcessor.Core/obj/Debug/net10.0/OrderProcessor.Core.GeneratedMSBuildEditorConfig.editorconfig
+/Users/vishenka/OrderProcessorLab/OrderProcessor.Core/obj/Debug/net10.0/OrderProcessor.Core.AssemblyInfoInputs.cache
+/Users/vishenka/OrderProcessorLab/OrderProcessor.Core/obj/Debug/net10.0/OrderProcessor.Core.AssemblyInfo.cs
+/Users/vishenka/OrderProcessorLab/OrderProcessor.Core/obj/Debug/net10.0/OrderProcessor.Core.csproj.CoreCompileInputs.cache
+/Users/vishenka/OrderProcessorLab/OrderProcessor.Core/obj/Debug/net10.0/OrderProcessor.Core.dll
+/Users/vishenka/OrderProcessorLab/OrderProcessor.Core/obj/Debug/net10.0/refint/OrderProcessor.Core.dll
+/Users/vishenka/OrderProcessorLab/OrderProcessor.Core/obj/Debug/net10.0/OrderProcessor.Core.pdb
+/Users/vishenka/OrderProcessorLab/OrderProcessor.Core/obj/Debug/net10.0/ref/OrderProcessor.Core.dll
